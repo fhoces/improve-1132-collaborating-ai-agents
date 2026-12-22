@@ -1,0 +1,5 @@
+__pycache__/
+*.pdf
+*.zip
+improved/inputs/data/
+improved/test/made-up-data/

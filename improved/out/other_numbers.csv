@@ -1,0 +1,12 @@
+number,place,printed,ours
+"People, human-AI","Table 1, PDF p. 16",1258,1258.0
+"People, human-human","Table 1, PDF p. 16",976,976.0
+"Ads submitted, all","Section 3.5, PDF p. 16",11024,11024.0
+"Text edits, all","Section 3.5, PDF p. 16",1889559,1889559.0
+"Image edits, all","Section 3.5, PDF p. 16",62119,62119.0
+"AI-generated images, all","Section 3.5, PDF p. 16",10074,10074.0
+"Messages, all (people and AI)","Section 3.5, PDF p. 16",182607,182606.0
+"Human-AI people in Table 6, Panel B","Table 6, PDF p. 50",1222,1222.0
+People with a message and a rated ad,"Table 6, PDF p. 50",2041,2041.0
+"Percent more messages, human-AI","Section 4.1, PDF p. 22",56,56.07698092968809
+"Percent fewer direct edits, human-AI","Section 4.1, PDF p. 22",73,72.5071872125826

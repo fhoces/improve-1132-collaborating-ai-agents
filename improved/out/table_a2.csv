@@ -1,0 +1,21 @@
+column,row,printed,ours,note
+"Individual, no demographics",Intercept,3.850,3.850409836065569,
+"Individual, no demographics","Intercept, standard error",0.129,0.1292706812271997,
+"Individual, no demographics","Intercept, stars",***,***,
+"Individual, no demographics",Human-AI,1.925,1.925424822122028,
+"Individual, no demographics","Human-AI, standard error",0.197,0.19708738530413566,
+"Individual, no demographics","Human-AI, stars",***,***,
+"Individual, no demographics",Observations,2234,2234,
+"Headline, side check",Human-AI mean,5.775,5.7758346581875974,printed value is the sum of the two printed cells
+Headline,Percent more ads per worker,50,50.0057111865647,"printed in the abstract, no table cell"
+Team,Intercept,7.623,7.622718052738337,the 493 human-human teams are taken from the paper
+Team,Human-AI,-1.847,-1.846883394550738,the 493 human-human teams are taken from the paper
+"Team, side check",Observations,1751,1751,the 493 human-human teams are taken from the paper
+Team,"Intercept, standard error",0.277,,not computable: the public files do not say which two people formed a team
+Team,"Human-AI, standard error",0.315,,not computable: the public files do not say which two people formed a team
+"Team, side check","Human-AI, standard error",0.315,0.31443123299636716,"the human-human part is the printed 0.277, the human-AI part is computed"
+"Individual, with demographics",Intercept,4.601,,"not computable: age and gender are public for human-AI people only; the other file has no person key, on purpose"
+"Individual, with demographics","Intercept, standard error",0.346,,"not computable: age and gender are public for human-AI people only; the other file has no person key, on purpose"
+"Individual, with demographics",Human-AI,1.954,,"not computable: age and gender are public for human-AI people only; the other file has no person key, on purpose"
+"Individual, with demographics","Human-AI, standard error",0.197,,"not computable: age and gender are public for human-AI people only; the other file has no person key, on purpose"
+"Individual, with demographics",Observations,2234,,"not computable: age and gender are public for human-AI people only; the other file has no person key, on purpose"

@@ -1,0 +1,9 @@
+file	source	date	bytes	sha256	note
+inputs/data/personality-pairing-osf.zip	https://osf.io/download/cyh46/ (project osf.io/qr5ae)	2026-12-22	1018144	75c2928eca3781c2c99ff5eb6f62f1237f49436ed4cf56db63eb040f80447576	the authors' data for the companion paper; no licence stated; not in this repository
+inputs/data/hh_benchmark.csv	inside the zip above	2026-12-22	384675	3f371345fcccc8102273cb93c0f182dba6556f9d76c2dab5e23b7d8a5c44f121	used by the code
+inputs/data/submissions.csv	inside the zip above	2026-12-22	67921	8cf2812d8b2be594f3021594c4de63fd9fd3d81cd4715607548f5dd054f9b417	used by the code
+inputs/data/ad_ratings.csv	inside the zip above	2026-12-22	755056	2b95acb14cb8c74dbcce1c0bc1d7e6c4156e6ffcfa1cc65d518f95f4a32362ef	used by the code
+inputs/data/participants.csv	inside the zip above	2026-12-22	196729	c7a44c982da0337c778d04e6d65890c6b9b6381aa7218d07d1b820a7147a37ee	used by the code
+inputs/data/randomization_balance.csv	inside the zip above	2026-12-22	43183	ef9527cda1bf21032bc1948a3f68418c3d7ebb415f0b6faf56ffd0c9e69f6a44	used by the code
+inputs/data/chat_labels.csv	inside the zip above	2026-12-22	7780062	ec8cd55bde5047ab6ff8f240ad604593f538b4a42df7be8fd0fe9e8874700697	used by the code
+not copied	https://arxiv.org/abs/2503.18238 (version 4)	2026-11-25		7f29bd786401cccce252b7ae3330fe2f498f88862fd61d25dc8e05f491c8c4ab	the paper, source of every printed number

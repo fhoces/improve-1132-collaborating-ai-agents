@@ -1,0 +1,17 @@
+Execution test, 2026-12-22 01:01:31, by the second agent: empty folder, new Python environment from requirements.txt, data downloaded again
+Python 3.12.12
+data ready in inputs/data
+fetch exit 0
+run_all exit 0
+PASS second computation: statsmodels and the two-sample formula give the same coefficients and errors
+PASS made-up data: the known answer comes back, and the comparison with the paper reports a miss
+PASS no person-level data in 26 files
+tests exit 0
+identical: table_a2.csv
+identical: other_numbers.csv
+identical: scenarios.csv
+identical: blank_counts.csv
+identical: demographics_approx.csv
+identical: checks.txt
+MAIN OUTPUT: human-human mean 3.8504 (3.850), human-AI mean 5.7758 (5.775), difference 1.9254 (1.925): MATCH
+TALLY: 20 equal at the printed digits, 1 within 4 percent, 0 missed, 7 not computable from the public files
