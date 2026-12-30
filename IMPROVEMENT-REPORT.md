@@ -5,8 +5,8 @@
 | Study | Collaborating with AI Agents: Field Experiments on Teamwork, Productivity, and Performance |
 | Authors | Harang Ju and Sinan Aral, 2025 |
 | Version used | arXiv 2503.18238, version 4, October 2026, https://arxiv.org/abs/2503.18238 |
-| Census score before | 4 of 7: data private, scored on a secondary output (Table 4). The headline alone was at level 3 |
-| Census score after | 6 of 7: our code runs on the data as the authors posted them and the main number matches; mark "our code" |
+| Census score before | 3 of 6: data private, scored on a secondary output (Table 4). The headline alone was at level 2 |
+| Census score after | 5 of 6: our code runs on the data as the authors posted them and the main number matches; mark "our code" |
 | Date | 22 December 2026 |
 | Done by | Claude Opus 5.5 (first searches) and Claude Opus 5.6 (check of the authors' files, plan, code, checks and report; a second agent on the same model for the second check), under the census project's improvement protocol |
 | Cost | 4.24 dollars at API list prices: 3.14 for the check of the public data, the plan, the code and its checks, and 1.10 for the second check, all of 22 December |
@@ -16,7 +16,7 @@
 ## 1. Summary
 The paper has no public code for its headline, and it does not say that its data are public. We found the data of the
 same experiment under a later paper by the same authors, and wrote code from the paper for its main table, Table A2
-(PDF page 52). The code gives 1.925 more ads per person with an AI partner, on a base of 3.850, as printed. This moves the study from 4 to 6 of 7.
+(PDF page 52). The code gives 1.925 more ads per person with an AI partner, on a base of 3.850, as printed. This moves the study from 3 to 5 of 6.
 
 **The 50 percent depends on 189 people whose ad count is blank in the data.** They are counted as zero ads. Without them
 the headline is 30 percent. Section 6 says why zero is the reading that fits the paper.
@@ -83,7 +83,7 @@ Standard errors are in parentheses. The two team numbers use the paper's count o
   that.
 - **It does not compute the standard errors per team.** The files do not say which two people worked together.
 - **It does not start from the raw records.** The authors posted counts per person. The platform's records, the 83
-  dropped sessions and the script that made the counts are not public. This is why level 7 is out of reach.
+  dropped sessions and the script that made the counts are not public. This is why level 6 is out of reach.
 - **It does not settle who was left out.** The paper drops 83 human-human sessions in which a partner left, 14 percent of
   those teams (PDF page 16). It reports no such rule for people with an AI partner. We cannot test what that does to the
   headline.
